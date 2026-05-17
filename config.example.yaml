@@ -1,0 +1,12 @@
+# Copy to config.yaml and fill in your credentials from https://my.telegram.org/apps
+telegram:
+  api_id: 0
+  api_hash: ""
+  # Optional: skip phone prompt (international format, e.g. +1234567890)
+  phone: ""
+
+# Session data directory (created automatically)
+session_dir: ".telejim"
+
+# Optional: set to true to skip live Telegram connection and use mock data only
+mock: false

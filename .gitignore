@@ -1,0 +1,16 @@
+# Binaries
+/telejim
+/bin/
+
+# Secrets & local config
+.env
+config.yaml
+
+# Session / TDLib-style storage
+.telejim/
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
